@@ -1,0 +1,7 @@
+sounddevice
+speechrecognition
+numpy
+scipy
+requests
+pyttsx3
+tk
